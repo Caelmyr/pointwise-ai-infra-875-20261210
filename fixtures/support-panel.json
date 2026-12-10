@@ -1,0 +1,16 @@
+{
+  "panel": "support-8",
+  "origin": 0,
+  "cells": [
+    "material",
+    "material",
+    "support",
+    "material",
+    "material",
+    "support",
+    "material",
+    "material"
+  ],
+  "max_cells": 6,
+  "max_entries": 2
+}

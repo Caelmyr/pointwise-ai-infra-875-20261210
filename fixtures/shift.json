@@ -1,0 +1,94 @@
+{
+  "track": {
+    "panel": "cast-8",
+    "origin": 0,
+    "cells": [
+      "material",
+      "material",
+      "material",
+      "material",
+      "material",
+      "material",
+      "material",
+      "material"
+    ],
+    "max_cells": 6,
+    "max_entries": 2
+  },
+  "uploads": [
+    {
+      "panel": "cast-8",
+      "transmission": "scan-a",
+      "rows": [
+        {
+          "event": "e0",
+          "position": 0,
+          "amplitude": 8,
+          "gain": 2,
+          "useful": true
+        },
+        {
+          "event": "e1",
+          "position": 1,
+          "amplitude": 32,
+          "gain": 2,
+          "useful": true
+        },
+        {
+          "event": "e3",
+          "position": 3,
+          "amplitude": 8,
+          "gain": 2,
+          "useful": true
+        }
+      ]
+    },
+    {
+      "panel": "cast-8",
+      "transmission": "scan-b",
+      "rows": [
+        {
+          "event": "e4",
+          "position": 4,
+          "amplitude": 6,
+          "gain": 2,
+          "useful": true
+        },
+        {
+          "event": "e6",
+          "position": 6,
+          "amplitude": 40,
+          "gain": 2,
+          "useful": true
+        },
+        {
+          "event": "e7",
+          "position": 7,
+          "amplitude": 10,
+          "gain": 2,
+          "useful": true
+        }
+      ]
+    }
+  ],
+  "plan": {
+    "panel": "cast-8",
+    "limit": 12,
+    "machine": "gantry-A",
+    "shift": "day",
+    "windows": [
+      {
+        "start": 1,
+        "stop": 7
+      }
+    ]
+  },
+  "movement": {
+    "leg": 0,
+    "start": 1,
+    "stop": 7,
+    "machine": "gantry-A",
+    "pass_id": "full-pass",
+    "peak": 20
+  }
+}
