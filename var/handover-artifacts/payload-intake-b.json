@@ -1,0 +1,27 @@
+{
+  "panel": "cast-8",
+  "transmission": "scan-b",
+  "rows": [
+    {
+      "event": "e4",
+      "position": 4,
+      "amplitude": 6,
+      "gain": 2,
+      "useful": true
+    },
+    {
+      "event": "e6",
+      "position": 6,
+      "amplitude": 40,
+      "gain": 2,
+      "useful": true
+    },
+    {
+      "event": "e7",
+      "position": 7,
+      "amplitude": 10,
+      "gain": 2,
+      "useful": true
+    }
+  ]
+}

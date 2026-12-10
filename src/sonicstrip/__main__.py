@@ -23,6 +23,10 @@ def main(argv=None):
     stress = subparsers.add_parser("fuzz", help="compare seeded partitions")
     stress.add_argument("--seed", type=int, default=18)
     stress.add_argument("--rounds", type=int, default=100)
+    shift = subparsers.add_parser("shift", help="run the shift evidence/retrace handover scenario")
+    shift.add_argument("--main-db", default="var/sonicstrip-handover.sqlite3")
+    shift.add_argument("--pause-db", default="var/sonicstrip-pause.sqlite3")
+    shift.add_argument("--artifacts", default="var/handover-artifacts")
     server = subparsers.add_parser("serve", help="serve the JSON operations")
     server.add_argument("--host", default="127.0.0.1")
     server.add_argument("--port", type=int, default=8080)
@@ -32,6 +36,9 @@ def main(argv=None):
             result = bench(args.size, args.trials)
         elif args.command == "fuzz":
             result = fuzz(args.seed, args.rounds)
+        elif args.command == "shift":
+            from .handover import run_shift
+            result = run_shift(args.main_db, args.pause_db, args.artifacts)
         else:
             app = Console(args.db)
             if args.command == "serve":

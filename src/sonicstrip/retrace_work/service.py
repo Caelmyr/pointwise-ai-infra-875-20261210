@@ -24,6 +24,10 @@ class WorkOrders:
     def at_complete(db, name, index):
         return Queue.complete(db, name, index)
 
+    @staticmethod
+    def at_report(db, name, index):
+        return Queue.mark_reported(db, name, index)
+
     def history(self, body):
         panel = field(body, "panel")
         entries = self.queue.list(panel)

@@ -1,0 +1,152 @@
+{
+  "db": "var/sonicstrip-pause.sqlite3",
+  "panel": "cast-8",
+  "order": "1af90c9231d8be9f184df7cf48837d936fd7f48df4083ad04b9a6fc3f75183f9",
+  "strategy": {
+    "id": "precise-split",
+    "label": "精确分段复扫",
+    "target_positions": [
+      1,
+      2,
+      5,
+      6
+    ],
+    "covers": {
+      "over_limit_positions": [
+        1,
+        6
+      ],
+      "missing_positions": [
+        2,
+        5
+      ]
+    },
+    "windows": [
+      {
+        "start": 1,
+        "stop": 3
+      },
+      {
+        "start": 5,
+        "stop": 7
+      }
+    ],
+    "cost": {
+      "entries": 2,
+      "cells": 4,
+      "material_cells": 4,
+      "support_cells": 0,
+      "max_cells": 6,
+      "max_entries": 2,
+      "spare_cells": 2,
+      "spare_entries": 0
+    },
+    "untouched_normal_neighbors": [
+      3,
+      4
+    ],
+    "additionally_swept_neighbors": [],
+    "consequence": "精确分段只重走目标格 [1, 2, 5, 6]：超限 [1, 6] 与漏测 [2, 5] 各成连续段，共 4 格、2 次进出（用满 max_entries=2）。正常邻格 [3, 4] 不在窗口内，其既有回波来源（事件身份与倍率归一结果）保持不变。",
+    "alternative": {
+      "id": "single-span",
+      "valid": true,
+      "windows": [
+        {
+          "start": 1,
+          "stop": 7
+        }
+      ],
+      "entries": 1,
+      "cells": 6,
+      "material_cells": 6,
+      "support_cells": 0,
+      "max_cells": 6,
+      "max_entries": 2,
+      "spare_cells": 0,
+      "spare_entries": 1
+    },
+    "selection": "precise-split is selected for this shift: it covers every evidenced gap/alert with the fewest cells and exactly the allowed entries, and never rewrites healthy neighbour records."
+  },
+  "first_receipt": {
+    "order": "1af90c9231d8be9f184df7cf48837d936fd7f48df4083ad04b9a6fc3f75183f9",
+    "leg": 0,
+    "machine": "gantry-A",
+    "pass_id": "handover-first",
+    "start": 1,
+    "stop": 2,
+    "peak": 18,
+    "receipt": "70c6405b3d92a83b42fab368bfc2791f20568a13ba41ddc0187dda941fae2e8d",
+    "actual_cells": 1,
+    "panel": "cast-8"
+  },
+  "closeout_after_first": {
+    "panel": "cast-8",
+    "order": "1af90c9231d8be9f184df7cf48837d936fd7f48df4083ad04b9a6fc3f75183f9",
+    "movement_verified": false,
+    "covered_cells": 1,
+    "remaining_cells": 3
+  },
+  "remainder_after_first": {
+    "order": "1af90c9231d8be9f184df7cf48837d936fd7f48df4083ad04b9a6fc3f75183f9",
+    "panel": "cast-8",
+    "machine": "gantry-A",
+    "legs": [
+      {
+        "leg": 0,
+        "queue_state": "complete",
+        "physical_state": "partial",
+        "passes": [
+          {
+            "pass_id": "handover-first",
+            "machine": "gantry-A",
+            "start": 1,
+            "stop": 2,
+            "actual_cells": 1,
+            "peak": 18,
+            "receipt": "70c6405b3d92a83b42fab368bfc2791f20568a13ba41ddc0187dda941fae2e8d"
+          }
+        ],
+        "planned_cells": 2,
+        "remaining_cells": 1,
+        "covered": 1,
+        "remaining": [
+          {
+            "start": 2,
+            "stop": 3
+          }
+        ]
+      },
+      {
+        "leg": 1,
+        "queue_state": "ready",
+        "physical_state": "open",
+        "passes": [],
+        "planned_cells": 2,
+        "remaining_cells": 2,
+        "covered": 0,
+        "remaining": [
+          {
+            "start": 5,
+            "stop": 7
+          }
+        ]
+      }
+    ],
+    "remaining": [
+      {
+        "leg": 0,
+        "start": 2,
+        "stop": 3
+      },
+      {
+        "leg": 1,
+        "start": 5,
+        "stop": 7
+      }
+    ],
+    "resumable": true,
+    "planned_cells": 4,
+    "covered_cells": 1,
+    "remaining_cells": 3
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "panel": "support-8",
+  "transmission": "scan-a",
+  "rows": [
+    {
+      "event": "e0",
+      "position": 0,
+      "amplitude": 8,
+      "gain": 2,
+      "useful": true
+    },
+    {
+      "event": "e1",
+      "position": 1,
+      "amplitude": 32,
+      "gain": 2,
+      "useful": true
+    },
+    {
+      "event": "e3",
+      "position": 3,
+      "amplitude": 8,
+      "gain": 2,
+      "useful": true
+    }
+  ]
+}

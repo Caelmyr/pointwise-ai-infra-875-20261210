@@ -1,0 +1,12 @@
+{
+  "panel": "cast-8",
+  "limit": 12,
+  "machine": "gantry-A",
+  "shift": "day",
+  "windows": [
+    {
+      "start": 1,
+      "stop": 7
+    }
+  ]
+}

@@ -35,7 +35,10 @@ class Footage:
             requested = Window.parse(windows[traversal.leg])
             if not requested.contains(traversal.reached):
                 raise ValueError("actual movement outside leg")
-            WorkOrders.at_complete(db, traversal.order, traversal.leg)
+            # A leg can receive several pass receipts (partial trip, restart,
+            # continuation).  Mark the leg reported when its first receipt is
+            # committed; coverage completeness is recomputed from receipts.
+            WorkOrders.at_report(db, traversal.order, traversal.leg)
             receipt = {**document, "receipt": traversal.checksum, "actual_cells": traversal.reached.length, "panel": order["panel"]}
             db.execute("INSERT INTO actual_passes VALUES (?,?,?,?)", (traversal.order, traversal.pass_id, traversal.checksum, canonical(receipt)))
         return receipt

@@ -1,0 +1,29 @@
+{
+  "http_health": {
+    "status": "ready"
+  },
+  "all_ok": true,
+  "order": "1af90c9231d8be9f184df7cf48837d936fd7f48df4083ad04b9a6fc3f75183f9",
+  "final_closeout": {
+    "panel": "cast-8",
+    "order": "1af90c9231d8be9f184df7cf48837d936fd7f48df4083ad04b9a6fc3f75183f9",
+    "movement_verified": true,
+    "covered_cells": 4,
+    "remaining_cells": 0
+  },
+  "passes": [
+    [
+      "handover-first",
+      1
+    ],
+    [
+      "handover-continue-l0",
+      1
+    ],
+    [
+      "handover-l1",
+      2
+    ]
+  ],
+  "out": "var/handover-artifacts/http-pause-resume.json"
+}

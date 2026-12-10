@@ -1,0 +1,34 @@
+{
+  "panel": "cast-8",
+  "transmission": "retrace-split-round",
+  "rows": [
+    {
+      "event": "r1",
+      "position": 1,
+      "amplitude": 30,
+      "gain": 2,
+      "useful": true
+    },
+    {
+      "event": "r2",
+      "position": 2,
+      "amplitude": 9,
+      "gain": 2,
+      "useful": true
+    },
+    {
+      "event": "r5",
+      "position": 5,
+      "amplitude": 7,
+      "gain": 2,
+      "useful": true
+    },
+    {
+      "event": "r6",
+      "position": 6,
+      "amplitude": 38,
+      "gain": 2,
+      "useful": true
+    }
+  ]
+}

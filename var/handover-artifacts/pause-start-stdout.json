@@ -1,0 +1,25 @@
+{
+  "order": "1af90c9231d8be9f184df7cf48837d936fd7f48df4083ad04b9a6fc3f75183f9",
+  "first_pass": "handover-first",
+  "first_cells": 1,
+  "closeout_after_first": {
+    "panel": "cast-8",
+    "order": "1af90c9231d8be9f184df7cf48837d936fd7f48df4083ad04b9a6fc3f75183f9",
+    "movement_verified": false,
+    "covered_cells": 1,
+    "remaining_cells": 3
+  },
+  "remainder_after_first": [
+    {
+      "leg": 0,
+      "start": 2,
+      "stop": 3
+    },
+    {
+      "leg": 1,
+      "start": 5,
+      "stop": 7
+    }
+  ],
+  "state_file": "var/handover-artifacts/pause-state.json"
+}

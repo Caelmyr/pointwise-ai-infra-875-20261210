@@ -46,6 +46,25 @@ class Queue:
         db.execute("UPDATE retraces SET legs=? WHERE order_key=?", (canonical(status), order))
         return cls.read(db, order)
 
+    @classmethod
+    def mark_reported(cls, db, order, index):
+        """Record that a movement receipt exists for a leg.
+
+        A leg may be walked in several partial passes (a shift handover can
+        stop mid-leg and resume later).  The queue state only tracks whether
+        the leg has been reported at least once; physical completeness is
+        always derived from the receipt intervals by the coverage windows
+        layer, so a partial pass never closes the un-walked cells.
+        """
+        current = cls.read(db, order)
+        status = current["status"]
+        if not 0 <= index < len(status):
+            raise ValueError("leg is not pending")
+        if status[index] == "ready":
+            status[index] = "complete"
+            db.execute("UPDATE retraces SET legs=? WHERE order_key=?", (canonical(status), order))
+        return cls.read(db, order)
+
     def list(self, panel):
         with transaction(self.path) as db:
             rows = db.execute("SELECT * FROM retraces WHERE panel=? ORDER BY rowid", (panel,))

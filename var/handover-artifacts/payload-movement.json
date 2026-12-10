@@ -1,0 +1,9 @@
+{
+  "leg": 0,
+  "start": 1,
+  "stop": 7,
+  "machine": "gantry-A",
+  "pass_id": "full-pass",
+  "peak": 20,
+  "order": "08f0dd36503ca14e38b2bacbfeb79438d0d0a0bf6e54c49ad4165b0b0553d138"
+}

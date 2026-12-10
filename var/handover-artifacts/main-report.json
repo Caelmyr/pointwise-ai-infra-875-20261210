@@ -1,0 +1,1896 @@
+{
+  "ledger": "var/sonicstrip-handover.sqlite3",
+  "original_manual_round": {
+    "order": "08f0dd36503ca14e38b2bacbfeb79438d0d0a0bf6e54c49ad4165b0b0553d138",
+    "receipt": {
+      "actual_cells": 6,
+      "leg": 0,
+      "machine": "gantry-A",
+      "order": "08f0dd36503ca14e38b2bacbfeb79438d0d0a0bf6e54c49ad4165b0b0553d138",
+      "panel": "cast-8",
+      "pass_id": "full-pass",
+      "peak": 20,
+      "receipt": "ca6fa93afd5f0982f39c287e92d69b4804db7e21f5a2b06d96b3dacdf4e7a8a2",
+      "start": 1,
+      "stop": 7
+    },
+    "closeout": {
+      "panel": "cast-8",
+      "order": "08f0dd36503ca14e38b2bacbfeb79438d0d0a0bf6e54c49ad4165b0b0553d138",
+      "movement_verified": true,
+      "covered_cells": 6,
+      "remaining_cells": 0
+    }
+  },
+  "evidence_canonical": {
+    "cast-8": {
+      "panel": "cast-8",
+      "denominators": {
+        "registered_cells": 8,
+        "required_material": 8,
+        "exempt_support": 0,
+        "blocked": 0,
+        "observed_positions": 6,
+        "observed_required_material": 6,
+        "alert_positions": [
+          1,
+          6
+        ]
+      },
+      "ratios": {
+        "alerts_over_observed": "1/3",
+        "alerts_over_required": "1/4",
+        "observed_over_required": "3/4",
+        "missing_over_required": "1/4"
+      },
+      "ranges": {
+        "missing_required": [
+          {
+            "start": 2,
+            "stop": 3
+          },
+          {
+            "start": 5,
+            "stop": 6
+          }
+        ],
+        "exempt_support": [],
+        "blocked": [],
+        "alert": [
+          {
+            "position": 1
+          },
+          {
+            "position": 6
+          }
+        ]
+      },
+      "uncertainty": {
+        "missing_cells": 2,
+        "definite_missing_no_record": 2,
+        "missing_quality_rejected": 0,
+        "missing_identity_conflict": 0,
+        "excluded_useful_false_rows": 0,
+        "duplicate_identity_rows": 0,
+        "conflicted_event_ids": []
+      },
+      "classification_counts": {
+        "normal": 4,
+        "over-limit": 2,
+        "missed": 2,
+        "exempt-support": 0,
+        "blocked": 0
+      },
+      "cells": [
+        {
+          "position": 0,
+          "state": "material",
+          "requires_echo": true,
+          "movement_allowed": true,
+          "observed": true,
+          "level": "4",
+          "events": [
+            "e0"
+          ],
+          "reading_count": 1,
+          "raw_rows": 1,
+          "excluded_rows": 0,
+          "classification": "normal",
+          "gap_reason": null
+        },
+        {
+          "position": 1,
+          "state": "material",
+          "requires_echo": true,
+          "movement_allowed": true,
+          "observed": true,
+          "level": "16",
+          "events": [
+            "e1"
+          ],
+          "reading_count": 1,
+          "raw_rows": 1,
+          "excluded_rows": 0,
+          "classification": "over-limit",
+          "gap_reason": null
+        },
+        {
+          "position": 2,
+          "state": "material",
+          "requires_echo": true,
+          "movement_allowed": true,
+          "observed": false,
+          "level": null,
+          "events": [],
+          "reading_count": 0,
+          "raw_rows": 0,
+          "excluded_rows": 0,
+          "classification": "missed",
+          "gap_reason": "no-probe-record"
+        },
+        {
+          "position": 3,
+          "state": "material",
+          "requires_echo": true,
+          "movement_allowed": true,
+          "observed": true,
+          "level": "4",
+          "events": [
+            "e3"
+          ],
+          "reading_count": 1,
+          "raw_rows": 1,
+          "excluded_rows": 0,
+          "classification": "normal",
+          "gap_reason": null
+        },
+        {
+          "position": 4,
+          "state": "material",
+          "requires_echo": true,
+          "movement_allowed": true,
+          "observed": true,
+          "level": "3",
+          "events": [
+            "e4"
+          ],
+          "reading_count": 1,
+          "raw_rows": 1,
+          "excluded_rows": 0,
+          "classification": "normal",
+          "gap_reason": null
+        },
+        {
+          "position": 5,
+          "state": "material",
+          "requires_echo": true,
+          "movement_allowed": true,
+          "observed": false,
+          "level": null,
+          "events": [],
+          "reading_count": 0,
+          "raw_rows": 0,
+          "excluded_rows": 0,
+          "classification": "missed",
+          "gap_reason": "no-probe-record"
+        },
+        {
+          "position": 6,
+          "state": "material",
+          "requires_echo": true,
+          "movement_allowed": true,
+          "observed": true,
+          "level": "20",
+          "events": [
+            "e6"
+          ],
+          "reading_count": 1,
+          "raw_rows": 1,
+          "excluded_rows": 0,
+          "classification": "over-limit",
+          "gap_reason": null
+        },
+        {
+          "position": 7,
+          "state": "material",
+          "requires_echo": true,
+          "movement_allowed": true,
+          "observed": true,
+          "level": "5",
+          "events": [
+            "e7"
+          ],
+          "reading_count": 1,
+          "raw_rows": 1,
+          "excluded_rows": 0,
+          "classification": "normal",
+          "gap_reason": null
+        }
+      ]
+    },
+    "support-8": {
+      "panel": "support-8",
+      "denominators": {
+        "registered_cells": 8,
+        "required_material": 6,
+        "exempt_support": 2,
+        "blocked": 0,
+        "observed_positions": 6,
+        "observed_required_material": 6,
+        "alert_positions": [
+          1,
+          6
+        ]
+      },
+      "ratios": {
+        "alerts_over_observed": "1/3",
+        "alerts_over_required": "1/3",
+        "observed_over_required": "1",
+        "missing_over_required": "0"
+      },
+      "ranges": {
+        "missing_required": [],
+        "exempt_support": [
+          {
+            "start": 2,
+            "stop": 3
+          },
+          {
+            "start": 5,
+            "stop": 6
+          }
+        ],
+        "blocked": [],
+        "alert": [
+          {
+            "position": 1
+          },
+          {
+            "position": 6
+          }
+        ]
+      },
+      "uncertainty": {
+        "missing_cells": 0,
+        "definite_missing_no_record": 0,
+        "missing_quality_rejected": 0,
+        "missing_identity_conflict": 0,
+        "excluded_useful_false_rows": 0,
+        "duplicate_identity_rows": 0,
+        "conflicted_event_ids": []
+      },
+      "classification_counts": {
+        "normal": 4,
+        "over-limit": 2,
+        "exempt-support": 2,
+        "missed": 0,
+        "blocked": 0
+      },
+      "cells": [
+        {
+          "position": 0,
+          "state": "material",
+          "requires_echo": true,
+          "movement_allowed": true,
+          "observed": true,
+          "level": "4",
+          "events": [
+            "e0"
+          ],
+          "reading_count": 1,
+          "raw_rows": 1,
+          "excluded_rows": 0,
+          "classification": "normal",
+          "gap_reason": null
+        },
+        {
+          "position": 1,
+          "state": "material",
+          "requires_echo": true,
+          "movement_allowed": true,
+          "observed": true,
+          "level": "16",
+          "events": [
+            "e1"
+          ],
+          "reading_count": 1,
+          "raw_rows": 1,
+          "excluded_rows": 0,
+          "classification": "over-limit",
+          "gap_reason": null
+        },
+        {
+          "position": 2,
+          "state": "support",
+          "requires_echo": false,
+          "movement_allowed": true,
+          "observed": false,
+          "level": null,
+          "events": [],
+          "reading_count": 0,
+          "raw_rows": 0,
+          "excluded_rows": 0,
+          "classification": "exempt-support",
+          "gap_reason": null
+        },
+        {
+          "position": 3,
+          "state": "material",
+          "requires_echo": true,
+          "movement_allowed": true,
+          "observed": true,
+          "level": "4",
+          "events": [
+            "e3"
+          ],
+          "reading_count": 1,
+          "raw_rows": 1,
+          "excluded_rows": 0,
+          "classification": "normal",
+          "gap_reason": null
+        },
+        {
+          "position": 4,
+          "state": "material",
+          "requires_echo": true,
+          "movement_allowed": true,
+          "observed": true,
+          "level": "3",
+          "events": [
+            "e4"
+          ],
+          "reading_count": 1,
+          "raw_rows": 1,
+          "excluded_rows": 0,
+          "classification": "normal",
+          "gap_reason": null
+        },
+        {
+          "position": 5,
+          "state": "support",
+          "requires_echo": false,
+          "movement_allowed": true,
+          "observed": false,
+          "level": null,
+          "events": [],
+          "reading_count": 0,
+          "raw_rows": 0,
+          "excluded_rows": 0,
+          "classification": "exempt-support",
+          "gap_reason": null
+        },
+        {
+          "position": 6,
+          "state": "material",
+          "requires_echo": true,
+          "movement_allowed": true,
+          "observed": true,
+          "level": "20",
+          "events": [
+            "e6"
+          ],
+          "reading_count": 1,
+          "raw_rows": 1,
+          "excluded_rows": 0,
+          "classification": "over-limit",
+          "gap_reason": null
+        },
+        {
+          "position": 7,
+          "state": "material",
+          "requires_echo": true,
+          "movement_allowed": true,
+          "observed": true,
+          "level": "5",
+          "events": [
+            "e7"
+          ],
+          "reading_count": 1,
+          "raw_rows": 1,
+          "excluded_rows": 0,
+          "classification": "normal",
+          "gap_reason": null
+        }
+      ]
+    },
+    "guard-8": {
+      "panel": "guard-8",
+      "denominators": {
+        "registered_cells": 8,
+        "required_material": 7,
+        "exempt_support": 0,
+        "blocked": 1,
+        "observed_positions": 0,
+        "observed_required_material": 0,
+        "alert_positions": []
+      },
+      "ratios": {
+        "alerts_over_observed": null,
+        "alerts_over_required": "0",
+        "observed_over_required": "0",
+        "missing_over_required": "1"
+      },
+      "ranges": {
+        "missing_required": [
+          {
+            "start": 0,
+            "stop": 3
+          },
+          {
+            "start": 4,
+            "stop": 8
+          }
+        ],
+        "exempt_support": [],
+        "blocked": [
+          {
+            "start": 3,
+            "stop": 4
+          }
+        ],
+        "alert": []
+      },
+      "uncertainty": {
+        "missing_cells": 7,
+        "definite_missing_no_record": 7,
+        "missing_quality_rejected": 0,
+        "missing_identity_conflict": 0,
+        "excluded_useful_false_rows": 0,
+        "duplicate_identity_rows": 0,
+        "conflicted_event_ids": []
+      },
+      "classification_counts": {
+        "missed": 7,
+        "blocked": 1,
+        "normal": 0,
+        "over-limit": 0,
+        "exempt-support": 0
+      },
+      "cells": [
+        {
+          "position": 0,
+          "state": "material",
+          "requires_echo": true,
+          "movement_allowed": true,
+          "observed": false,
+          "level": null,
+          "events": [],
+          "reading_count": 0,
+          "raw_rows": 0,
+          "excluded_rows": 0,
+          "classification": "missed",
+          "gap_reason": "no-probe-record"
+        },
+        {
+          "position": 1,
+          "state": "material",
+          "requires_echo": true,
+          "movement_allowed": true,
+          "observed": false,
+          "level": null,
+          "events": [],
+          "reading_count": 0,
+          "raw_rows": 0,
+          "excluded_rows": 0,
+          "classification": "missed",
+          "gap_reason": "no-probe-record"
+        },
+        {
+          "position": 2,
+          "state": "material",
+          "requires_echo": true,
+          "movement_allowed": true,
+          "observed": false,
+          "level": null,
+          "events": [],
+          "reading_count": 0,
+          "raw_rows": 0,
+          "excluded_rows": 0,
+          "classification": "missed",
+          "gap_reason": "no-probe-record"
+        },
+        {
+          "position": 3,
+          "state": "blocked",
+          "requires_echo": false,
+          "movement_allowed": false,
+          "observed": false,
+          "level": null,
+          "events": [],
+          "reading_count": 0,
+          "raw_rows": 0,
+          "excluded_rows": 0,
+          "classification": "blocked",
+          "gap_reason": null
+        },
+        {
+          "position": 4,
+          "state": "material",
+          "requires_echo": true,
+          "movement_allowed": true,
+          "observed": false,
+          "level": null,
+          "events": [],
+          "reading_count": 0,
+          "raw_rows": 0,
+          "excluded_rows": 0,
+          "classification": "missed",
+          "gap_reason": "no-probe-record"
+        },
+        {
+          "position": 5,
+          "state": "material",
+          "requires_echo": true,
+          "movement_allowed": true,
+          "observed": false,
+          "level": null,
+          "events": [],
+          "reading_count": 0,
+          "raw_rows": 0,
+          "excluded_rows": 0,
+          "classification": "missed",
+          "gap_reason": "no-probe-record"
+        },
+        {
+          "position": 6,
+          "state": "material",
+          "requires_echo": true,
+          "movement_allowed": true,
+          "observed": false,
+          "level": null,
+          "events": [],
+          "reading_count": 0,
+          "raw_rows": 0,
+          "excluded_rows": 0,
+          "classification": "missed",
+          "gap_reason": "no-probe-record"
+        },
+        {
+          "position": 7,
+          "state": "material",
+          "requires_echo": true,
+          "movement_allowed": true,
+          "observed": false,
+          "level": null,
+          "events": [],
+          "reading_count": 0,
+          "raw_rows": 0,
+          "excluded_rows": 0,
+          "classification": "missed",
+          "gap_reason": "no-probe-record"
+        }
+      ]
+    },
+    "contrast": {
+      "first": "cast-8",
+      "second": "support-8",
+      "equal_fraction": true,
+      "first_positions": 6,
+      "second_positions": 6,
+      "first_ratio": "1/3",
+      "second_ratio": "1/3"
+    },
+    "blocked_crossing_rejected": {
+      "operation": "plan",
+      "payload": {
+        "panel": "guard-8",
+        "limit": 12,
+        "machine": "gantry-A",
+        "shift": "day",
+        "windows": [
+          {
+            "start": 1,
+            "stop": 7
+          }
+        ]
+      },
+      "error": "rescan crosses a blocked grid cell"
+    }
+  },
+  "robustness": {
+    "redelivery": [
+      {
+        "retained": false,
+        "transmission": "scan-a",
+        "received": 3,
+        "useful": 3
+      },
+      {
+        "retained": false,
+        "transmission": "scan-b",
+        "received": 3,
+        "useful": 3
+      }
+    ],
+    "evidence_after_mutations": {
+      "panel": "cast-8",
+      "denominators": {
+        "registered_cells": 8,
+        "required_material": 8,
+        "exempt_support": 0,
+        "blocked": 0,
+        "observed_positions": 6,
+        "observed_required_material": 6,
+        "alert_positions": [
+          1,
+          6
+        ]
+      },
+      "ratios": {
+        "alerts_over_observed": "1/3",
+        "alerts_over_required": "1/4",
+        "observed_over_required": "3/4",
+        "missing_over_required": "1/4"
+      },
+      "ranges": {
+        "missing_required": [
+          {
+            "start": 2,
+            "stop": 3
+          },
+          {
+            "start": 5,
+            "stop": 6
+          }
+        ],
+        "exempt_support": [],
+        "blocked": [],
+        "alert": [
+          {
+            "position": 1
+          },
+          {
+            "position": 6
+          }
+        ]
+      },
+      "uncertainty": {
+        "missing_cells": 2,
+        "definite_missing_no_record": 0,
+        "missing_quality_rejected": 2,
+        "missing_identity_conflict": 0,
+        "excluded_useful_false_rows": 2,
+        "duplicate_identity_rows": 3,
+        "conflicted_event_ids": []
+      },
+      "classification_counts": {
+        "normal": 4,
+        "over-limit": 2,
+        "missed": 2,
+        "exempt-support": 0,
+        "blocked": 0
+      },
+      "cells": [
+        {
+          "position": 0,
+          "state": "material",
+          "requires_echo": true,
+          "movement_allowed": true,
+          "observed": true,
+          "level": "4",
+          "events": [
+            "e0"
+          ],
+          "reading_count": 1,
+          "raw_rows": 2,
+          "excluded_rows": 0,
+          "classification": "normal",
+          "gap_reason": null
+        },
+        {
+          "position": 1,
+          "state": "material",
+          "requires_echo": true,
+          "movement_allowed": true,
+          "observed": true,
+          "level": "16",
+          "events": [
+            "e1"
+          ],
+          "reading_count": 1,
+          "raw_rows": 2,
+          "excluded_rows": 0,
+          "classification": "over-limit",
+          "gap_reason": null
+        },
+        {
+          "position": 2,
+          "state": "material",
+          "requires_echo": true,
+          "movement_allowed": true,
+          "observed": false,
+          "level": null,
+          "events": [],
+          "reading_count": 0,
+          "raw_rows": 1,
+          "excluded_rows": 1,
+          "classification": "missed",
+          "gap_reason": "quality-excluded"
+        },
+        {
+          "position": 3,
+          "state": "material",
+          "requires_echo": true,
+          "movement_allowed": true,
+          "observed": true,
+          "level": "4",
+          "events": [
+            "e3"
+          ],
+          "reading_count": 1,
+          "raw_rows": 2,
+          "excluded_rows": 0,
+          "classification": "normal",
+          "gap_reason": null
+        },
+        {
+          "position": 4,
+          "state": "material",
+          "requires_echo": true,
+          "movement_allowed": true,
+          "observed": true,
+          "level": "3",
+          "events": [
+            "e4"
+          ],
+          "reading_count": 1,
+          "raw_rows": 1,
+          "excluded_rows": 0,
+          "classification": "normal",
+          "gap_reason": null
+        },
+        {
+          "position": 5,
+          "state": "material",
+          "requires_echo": true,
+          "movement_allowed": true,
+          "observed": false,
+          "level": null,
+          "events": [],
+          "reading_count": 0,
+          "raw_rows": 1,
+          "excluded_rows": 1,
+          "classification": "missed",
+          "gap_reason": "quality-excluded"
+        },
+        {
+          "position": 6,
+          "state": "material",
+          "requires_echo": true,
+          "movement_allowed": true,
+          "observed": true,
+          "level": "20",
+          "events": [
+            "e6"
+          ],
+          "reading_count": 1,
+          "raw_rows": 1,
+          "excluded_rows": 0,
+          "classification": "over-limit",
+          "gap_reason": null
+        },
+        {
+          "position": 7,
+          "state": "material",
+          "requires_echo": true,
+          "movement_allowed": true,
+          "observed": true,
+          "level": "5",
+          "events": [
+            "e7"
+          ],
+          "reading_count": 1,
+          "raw_rows": 1,
+          "excluded_rows": 0,
+          "classification": "normal",
+          "gap_reason": null
+        }
+      ]
+    }
+  },
+  "chosen_strategy": {
+    "order": {
+      "order": "1af90c9231d8be9f184df7cf48837d936fd7f48df4083ad04b9a6fc3f75183f9",
+      "status": [
+        "ready",
+        "ready"
+      ],
+      "alert_summary": {
+        "alert_fraction": "1/3",
+        "alerts": [
+          1,
+          6
+        ],
+        "evidence": {
+          "discarded_conflicts": [],
+          "duplicates": 0,
+          "ignored": 0,
+          "points": [
+            {
+              "count": 1,
+              "events": [
+                "e0"
+              ],
+              "level": "4",
+              "position": 0
+            },
+            {
+              "count": 1,
+              "events": [
+                "e1"
+              ],
+              "level": "16",
+              "position": 1
+            },
+            {
+              "count": 1,
+              "events": [
+                "e3"
+              ],
+              "level": "4",
+              "position": 3
+            },
+            {
+              "count": 1,
+              "events": [
+                "e4"
+              ],
+              "level": "3",
+              "position": 4
+            },
+            {
+              "count": 1,
+              "events": [
+                "e6"
+              ],
+              "level": "20",
+              "position": 6
+            },
+            {
+              "count": 1,
+              "events": [
+                "e7"
+              ],
+              "level": "5",
+              "position": 7
+            }
+          ]
+        },
+        "limit": 12,
+        "max_level": "20",
+        "min_level": "3",
+        "panel": "cast-8",
+        "positions": 6
+      },
+      "machine": "gantry-A",
+      "panel": "cast-8",
+      "plan": {
+        "entries": 2,
+        "material_cells": 4,
+        "panel": "cast-8",
+        "strategy": {
+          "additionally_swept_neighbors": [],
+          "alternative": {
+            "cells": 6,
+            "entries": 1,
+            "id": "single-span",
+            "material_cells": 6,
+            "max_cells": 6,
+            "max_entries": 2,
+            "spare_cells": 0,
+            "spare_entries": 1,
+            "support_cells": 0,
+            "valid": true,
+            "windows": [
+              {
+                "start": 1,
+                "stop": 7
+              }
+            ]
+          },
+          "consequence": "精确分段只重走目标格 [1, 2, 5, 6]：超限 [1, 6] 与漏测 [2, 5] 各成连续段，共 4 格、2 次进出（用满 max_entries=2）。正常邻格 [3, 4] 不在窗口内，其既有回波来源（事件身份与倍率归一结果）保持不变。",
+          "cost": {
+            "cells": 4,
+            "entries": 2,
+            "material_cells": 4,
+            "max_cells": 6,
+            "max_entries": 2,
+            "spare_cells": 2,
+            "spare_entries": 0,
+            "support_cells": 0
+          },
+          "covers": {
+            "missing_positions": [
+              2,
+              5
+            ],
+            "over_limit_positions": [
+              1,
+              6
+            ]
+          },
+          "id": "precise-split",
+          "label": "精确分段复扫",
+          "selection": "precise-split is selected for this shift: it covers every evidenced gap/alert with the fewest cells and exactly the allowed entries, and never rewrites healthy neighbour records.",
+          "target_positions": [
+            1,
+            2,
+            5,
+            6
+          ],
+          "untouched_normal_neighbors": [
+            3,
+            4
+          ],
+          "windows": [
+            {
+              "start": 1,
+              "stop": 3
+            },
+            {
+              "start": 5,
+              "stop": 7
+            }
+          ]
+        },
+        "support_cells": 0,
+        "total_cells": 4,
+        "windows": [
+          {
+            "start": 1,
+            "stop": 3
+          },
+          {
+            "start": 5,
+            "stop": 7
+          }
+        ]
+      },
+      "shift": "day"
+    },
+    "strategy": {
+      "id": "precise-split",
+      "label": "精确分段复扫",
+      "target_positions": [
+        1,
+        2,
+        5,
+        6
+      ],
+      "covers": {
+        "over_limit_positions": [
+          1,
+          6
+        ],
+        "missing_positions": [
+          2,
+          5
+        ]
+      },
+      "windows": [
+        {
+          "start": 1,
+          "stop": 3
+        },
+        {
+          "start": 5,
+          "stop": 7
+        }
+      ],
+      "cost": {
+        "entries": 2,
+        "cells": 4,
+        "material_cells": 4,
+        "support_cells": 0,
+        "max_cells": 6,
+        "max_entries": 2,
+        "spare_cells": 2,
+        "spare_entries": 0
+      },
+      "untouched_normal_neighbors": [
+        3,
+        4
+      ],
+      "additionally_swept_neighbors": [],
+      "consequence": "精确分段只重走目标格 [1, 2, 5, 6]：超限 [1, 6] 与漏测 [2, 5] 各成连续段，共 4 格、2 次进出（用满 max_entries=2）。正常邻格 [3, 4] 不在窗口内，其既有回波来源（事件身份与倍率归一结果）保持不变。",
+      "alternative": {
+        "id": "single-span",
+        "valid": true,
+        "windows": [
+          {
+            "start": 1,
+            "stop": 7
+          }
+        ],
+        "entries": 1,
+        "cells": 6,
+        "material_cells": 6,
+        "support_cells": 0,
+        "max_cells": 6,
+        "max_entries": 2,
+        "spare_cells": 0,
+        "spare_entries": 1
+      },
+      "selection": "precise-split is selected for this shift: it covers every evidenced gap/alert with the fewest cells and exactly the allowed entries, and never rewrites healthy neighbour records."
+    }
+  },
+  "complete_round": {
+    "passes": [
+      {
+        "order": "1af90c9231d8be9f184df7cf48837d936fd7f48df4083ad04b9a6fc3f75183f9",
+        "leg": 0,
+        "machine": "gantry-A",
+        "pass_id": "round-split-l0",
+        "start": 1,
+        "stop": 3,
+        "peak": 32,
+        "receipt": "1df440676e7687711dfe53e31f37049cabaa9fa2a4127f4a2e7f8495c9b93cfc",
+        "actual_cells": 2,
+        "panel": "cast-8"
+      },
+      {
+        "order": "1af90c9231d8be9f184df7cf48837d936fd7f48df4083ad04b9a6fc3f75183f9",
+        "leg": 1,
+        "machine": "gantry-A",
+        "pass_id": "round-split-l1",
+        "start": 5,
+        "stop": 7,
+        "peak": 40,
+        "receipt": "ae1a508017df28da51b7692e44e78ed89a5e7a1e485bc696ed016b4242940dec",
+        "actual_cells": 2,
+        "panel": "cast-8"
+      }
+    ],
+    "remainder": {
+      "order": "1af90c9231d8be9f184df7cf48837d936fd7f48df4083ad04b9a6fc3f75183f9",
+      "panel": "cast-8",
+      "machine": "gantry-A",
+      "legs": [
+        {
+          "leg": 0,
+          "queue_state": "complete",
+          "physical_state": "complete",
+          "passes": [
+            {
+              "pass_id": "round-split-l0",
+              "machine": "gantry-A",
+              "start": 1,
+              "stop": 3,
+              "actual_cells": 2,
+              "peak": 32,
+              "receipt": "1df440676e7687711dfe53e31f37049cabaa9fa2a4127f4a2e7f8495c9b93cfc"
+            }
+          ],
+          "planned_cells": 2,
+          "remaining_cells": 0,
+          "covered": 2,
+          "remaining": []
+        },
+        {
+          "leg": 1,
+          "queue_state": "complete",
+          "physical_state": "complete",
+          "passes": [
+            {
+              "pass_id": "round-split-l1",
+              "machine": "gantry-A",
+              "start": 5,
+              "stop": 7,
+              "actual_cells": 2,
+              "peak": 40,
+              "receipt": "ae1a508017df28da51b7692e44e78ed89a5e7a1e485bc696ed016b4242940dec"
+            }
+          ],
+          "planned_cells": 2,
+          "remaining_cells": 0,
+          "covered": 2,
+          "remaining": []
+        }
+      ],
+      "remaining": [],
+      "resumable": false,
+      "planned_cells": 4,
+      "covered_cells": 4,
+      "remaining_cells": 0
+    },
+    "closeout": {
+      "panel": "cast-8",
+      "order": "1af90c9231d8be9f184df7cf48837d936fd7f48df4083ad04b9a6fc3f75183f9",
+      "movement_verified": true,
+      "covered_cells": 4,
+      "remaining_cells": 0
+    },
+    "book": {
+      "order": "1af90c9231d8be9f184df7cf48837d936fd7f48df4083ad04b9a6fc3f75183f9",
+      "machine": null,
+      "passes": 2,
+      "motion_cells_in_receipts": 4,
+      "receipts": [
+        {
+          "actual_cells": 2,
+          "leg": 0,
+          "machine": "gantry-A",
+          "order": "1af90c9231d8be9f184df7cf48837d936fd7f48df4083ad04b9a6fc3f75183f9",
+          "panel": "cast-8",
+          "pass_id": "round-split-l0",
+          "peak": 32,
+          "receipt": "1df440676e7687711dfe53e31f37049cabaa9fa2a4127f4a2e7f8495c9b93cfc",
+          "start": 1,
+          "stop": 3
+        },
+        {
+          "actual_cells": 2,
+          "leg": 1,
+          "machine": "gantry-A",
+          "order": "1af90c9231d8be9f184df7cf48837d936fd7f48df4083ad04b9a6fc3f75183f9",
+          "panel": "cast-8",
+          "pass_id": "round-split-l1",
+          "peak": 40,
+          "receipt": "ae1a508017df28da51b7692e44e78ed89a5e7a1e485bc696ed016b4242940dec",
+          "start": 5,
+          "stop": 7
+        }
+      ]
+    }
+  },
+  "post_retrace": {
+    "intake": {
+      "retained": true,
+      "transmission": "retrace-split-round",
+      "received": 4,
+      "useful": 4
+    },
+    "evidence": {
+      "panel": "cast-8",
+      "denominators": {
+        "registered_cells": 8,
+        "required_material": 8,
+        "exempt_support": 0,
+        "blocked": 0,
+        "observed_positions": 8,
+        "observed_required_material": 8,
+        "alert_positions": [
+          1,
+          6
+        ]
+      },
+      "ratios": {
+        "alerts_over_observed": "1/4",
+        "alerts_over_required": "1/4",
+        "observed_over_required": "1",
+        "missing_over_required": "0"
+      },
+      "ranges": {
+        "missing_required": [],
+        "exempt_support": [],
+        "blocked": [],
+        "alert": [
+          {
+            "position": 1
+          },
+          {
+            "position": 6
+          }
+        ]
+      },
+      "uncertainty": {
+        "missing_cells": 0,
+        "definite_missing_no_record": 0,
+        "missing_quality_rejected": 0,
+        "missing_identity_conflict": 0,
+        "excluded_useful_false_rows": 2,
+        "duplicate_identity_rows": 3,
+        "conflicted_event_ids": []
+      },
+      "classification_counts": {
+        "normal": 6,
+        "over-limit": 2,
+        "missed": 0,
+        "exempt-support": 0,
+        "blocked": 0
+      },
+      "cells": [
+        {
+          "position": 0,
+          "state": "material",
+          "requires_echo": true,
+          "movement_allowed": true,
+          "observed": true,
+          "level": "4",
+          "events": [
+            "e0"
+          ],
+          "reading_count": 1,
+          "raw_rows": 2,
+          "excluded_rows": 0,
+          "classification": "normal",
+          "gap_reason": null
+        },
+        {
+          "position": 1,
+          "state": "material",
+          "requires_echo": true,
+          "movement_allowed": true,
+          "observed": true,
+          "level": "31/2",
+          "events": [
+            "e1",
+            "r1"
+          ],
+          "reading_count": 2,
+          "raw_rows": 3,
+          "excluded_rows": 0,
+          "classification": "over-limit",
+          "gap_reason": null
+        },
+        {
+          "position": 2,
+          "state": "material",
+          "requires_echo": true,
+          "movement_allowed": true,
+          "observed": true,
+          "level": "9/2",
+          "events": [
+            "r2"
+          ],
+          "reading_count": 1,
+          "raw_rows": 2,
+          "excluded_rows": 1,
+          "classification": "normal",
+          "gap_reason": null
+        },
+        {
+          "position": 3,
+          "state": "material",
+          "requires_echo": true,
+          "movement_allowed": true,
+          "observed": true,
+          "level": "4",
+          "events": [
+            "e3"
+          ],
+          "reading_count": 1,
+          "raw_rows": 2,
+          "excluded_rows": 0,
+          "classification": "normal",
+          "gap_reason": null
+        },
+        {
+          "position": 4,
+          "state": "material",
+          "requires_echo": true,
+          "movement_allowed": true,
+          "observed": true,
+          "level": "3",
+          "events": [
+            "e4"
+          ],
+          "reading_count": 1,
+          "raw_rows": 1,
+          "excluded_rows": 0,
+          "classification": "normal",
+          "gap_reason": null
+        },
+        {
+          "position": 5,
+          "state": "material",
+          "requires_echo": true,
+          "movement_allowed": true,
+          "observed": true,
+          "level": "7/2",
+          "events": [
+            "r5"
+          ],
+          "reading_count": 1,
+          "raw_rows": 2,
+          "excluded_rows": 1,
+          "classification": "normal",
+          "gap_reason": null
+        },
+        {
+          "position": 6,
+          "state": "material",
+          "requires_echo": true,
+          "movement_allowed": true,
+          "observed": true,
+          "level": "39/2",
+          "events": [
+            "e6",
+            "r6"
+          ],
+          "reading_count": 2,
+          "raw_rows": 2,
+          "excluded_rows": 0,
+          "classification": "over-limit",
+          "gap_reason": null
+        },
+        {
+          "position": 7,
+          "state": "material",
+          "requires_echo": true,
+          "movement_allowed": true,
+          "observed": true,
+          "level": "5",
+          "events": [
+            "e7"
+          ],
+          "reading_count": 1,
+          "raw_rows": 1,
+          "excluded_rows": 0,
+          "classification": "normal",
+          "gap_reason": null
+        }
+      ]
+    },
+    "readings": {
+      "2": {
+        "panel": "cast-8",
+        "observed": true,
+        "position": 2,
+        "level": "9/2",
+        "count": 1,
+        "events": [
+          "r2"
+        ],
+        "encoder_state": "material"
+      },
+      "5": {
+        "panel": "cast-8",
+        "observed": true,
+        "position": 5,
+        "level": "7/2",
+        "count": 1,
+        "events": [
+          "r5"
+        ],
+        "encoder_state": "material"
+      },
+      "3": {
+        "panel": "cast-8",
+        "observed": true,
+        "position": 3,
+        "level": "4",
+        "count": 1,
+        "events": [
+          "e3"
+        ],
+        "encoder_state": "material"
+      },
+      "4": {
+        "panel": "cast-8",
+        "observed": true,
+        "position": 4,
+        "level": "3",
+        "count": 1,
+        "events": [
+          "e4"
+        ],
+        "encoder_state": "material"
+      }
+    }
+  },
+  "route_comparison": {
+    "panel": "cast-8",
+    "routes": [
+      {
+        "name": "precise-split",
+        "panel": "cast-8",
+        "windows": [
+          {
+            "start": 1,
+            "stop": 3
+          },
+          {
+            "start": 5,
+            "stop": 7
+          }
+        ],
+        "material_cells": 4,
+        "support_cells": 0,
+        "total_cells": 4,
+        "entries": 2,
+        "spare_moves": 2,
+        "spare_entries": 0
+      },
+      {
+        "name": "single-span",
+        "panel": "cast-8",
+        "windows": [
+          {
+            "start": 1,
+            "stop": 7
+          }
+        ],
+        "material_cells": 6,
+        "support_cells": 0,
+        "total_cells": 6,
+        "entries": 1,
+        "spare_moves": 0,
+        "spare_entries": 1
+      }
+    ]
+  },
+  "shift_recap": {
+    "panel": "cast-8",
+    "shift": "day",
+    "order_totals": [
+      {
+        "order": "08f0dd36503ca14e38b2bacbfeb79438d0d0a0bf6e54c49ad4165b0b0553d138",
+        "machine": "gantry-A",
+        "covered_cells": 6,
+        "remaining_cells": 0
+      },
+      {
+        "order": "1af90c9231d8be9f184df7cf48837d936fd7f48df4083ad04b9a6fc3f75183f9",
+        "machine": "gantry-A",
+        "covered_cells": 4,
+        "remaining_cells": 0
+      }
+    ]
+  },
+  "checks": [
+    {
+      "name": "original manual plan yields a 6-cell receipt",
+      "ok": true,
+      "detail": {
+        "pass_id": "full-pass",
+        "span": [
+          1,
+          7
+        ]
+      }
+    },
+    {
+      "name": "original manual round closes with 6/6 covered",
+      "ok": true,
+      "detail": {
+        "panel": "cast-8",
+        "order": "08f0dd36503ca14e38b2bacbfeb79438d0d0a0bf6e54c49ad4165b0b0553d138",
+        "movement_verified": true,
+        "covered_cells": 6,
+        "remaining_cells": 0
+      }
+    },
+    {
+      "name": "cast-8 dual denominators are 6 observed / 8 required",
+      "ok": true,
+      "detail": {
+        "registered_cells": 8,
+        "required_material": 8,
+        "exempt_support": 0,
+        "blocked": 0,
+        "observed_positions": 6,
+        "observed_required_material": 6,
+        "alert_positions": [
+          1,
+          6
+        ]
+      }
+    },
+    {
+      "name": "cast-8 ratios expose both denominators",
+      "ok": true,
+      "detail": {
+        "alerts_over_observed": "1/3",
+        "alerts_over_required": "1/4",
+        "observed_over_required": "3/4",
+        "missing_over_required": "1/4"
+      }
+    },
+    {
+      "name": "cast-8 explainable missing ranges are [2,3) and [5,6)",
+      "ok": true,
+      "detail": [
+        {
+          "start": 2,
+          "stop": 3
+        },
+        {
+          "start": 5,
+          "stop": 6
+        }
+      ]
+    },
+    {
+      "name": "positions 1 and 6 are genuine over-limit on cast-8",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "positions 2 and 5 are in-range required material with no probe record",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "support-8 has 6 required material cells all observed plus 2 exempt supports",
+      "ok": true,
+      "detail": {
+        "registered_cells": 8,
+        "required_material": 6,
+        "exempt_support": 2,
+        "blocked": 0,
+        "observed_positions": 6,
+        "observed_required_material": 6,
+        "alert_positions": [
+          1,
+          6
+        ]
+      }
+    },
+    {
+      "name": "support-8 keeps the same 1/3 screening fraction but full required coverage",
+      "ok": true,
+      "detail": {
+        "alerts_over_observed": "1/3",
+        "alerts_over_required": "1/3",
+        "observed_over_required": "1",
+        "missing_over_required": "0"
+      }
+    },
+    {
+      "name": "support-8 exempt ranges are exactly encoder positions 2 and 5",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "positions 2 and 5 are exempt support on support-8",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "contrast reproduces the misleading equal 1/3 alarm fractions",
+      "ok": true,
+      "detail": {
+        "first": "cast-8",
+        "second": "support-8",
+        "equal_fraction": true,
+        "first_positions": 6,
+        "second_positions": 6,
+        "first_ratio": "1/3",
+        "second_ratio": "1/3"
+      }
+    },
+    {
+      "name": "guard-8 position 3 is forbidden movement and plan crossing it is rejected",
+      "ok": true,
+      "detail": {
+        "position": 3,
+        "requires_echo": false,
+        "movement_allowed": false,
+        "state": "blocked"
+      }
+    },
+    {
+      "name": "evidence view reports the blocked range [3,4)",
+      "ok": true,
+      "detail": [
+        {
+          "start": 3,
+          "stop": 4
+        }
+      ]
+    },
+    {
+      "name": "chosen strategy is exactly [1,3) and [5,7)",
+      "ok": true,
+      "detail": [
+        {
+          "start": 1,
+          "stop": 3
+        },
+        {
+          "start": 5,
+          "stop": 7
+        }
+      ]
+    },
+    {
+      "name": "strategy cost is 4 cells and both entries",
+      "ok": true,
+      "detail": {
+        "entries": 2,
+        "cells": 4,
+        "material_cells": 4,
+        "support_cells": 0,
+        "max_cells": 6,
+        "max_entries": 2,
+        "spare_cells": 2,
+        "spare_entries": 0
+      }
+    },
+    {
+      "name": "healthy neighbours 3 and 4 are outside the precise windows",
+      "ok": true,
+      "detail": [
+        3,
+        4
+      ]
+    },
+    {
+      "name": "alternative single-span [1,7) costs 6 cells in one entry",
+      "ok": true,
+      "detail": {
+        "id": "single-span",
+        "valid": true,
+        "windows": [
+          {
+            "start": 1,
+            "stop": 7
+          }
+        ],
+        "entries": 1,
+        "cells": 6,
+        "material_cells": 6,
+        "support_cells": 0,
+        "max_cells": 6,
+        "max_entries": 2,
+        "spare_cells": 0,
+        "spare_entries": 1
+      }
+    },
+    {
+      "name": "strategy coverage/cost is persisted inside the order plan",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "complete round walks 2 + 2 cells",
+      "ok": true,
+      "detail": [
+        2,
+        2
+      ]
+    },
+    {
+      "name": "remainder reports zero un-walked cells after the complete round",
+      "ok": true,
+      "detail": {
+        "order": "1af90c9231d8be9f184df7cf48837d936fd7f48df4083ad04b9a6fc3f75183f9",
+        "panel": "cast-8",
+        "machine": "gantry-A",
+        "legs": [
+          {
+            "leg": 0,
+            "queue_state": "complete",
+            "physical_state": "complete",
+            "passes": [
+              {
+                "pass_id": "round-split-l0",
+                "machine": "gantry-A",
+                "start": 1,
+                "stop": 3,
+                "actual_cells": 2,
+                "peak": 32,
+                "receipt": "1df440676e7687711dfe53e31f37049cabaa9fa2a4127f4a2e7f8495c9b93cfc"
+              }
+            ],
+            "planned_cells": 2,
+            "remaining_cells": 0,
+            "covered": 2,
+            "remaining": []
+          },
+          {
+            "leg": 1,
+            "queue_state": "complete",
+            "physical_state": "complete",
+            "passes": [
+              {
+                "pass_id": "round-split-l1",
+                "machine": "gantry-A",
+                "start": 5,
+                "stop": 7,
+                "actual_cells": 2,
+                "peak": 40,
+                "receipt": "ae1a508017df28da51b7692e44e78ed89a5e7a1e485bc696ed016b4242940dec"
+              }
+            ],
+            "planned_cells": 2,
+            "remaining_cells": 0,
+            "covered": 2,
+            "remaining": []
+          }
+        ],
+        "remaining": [],
+        "resumable": false,
+        "planned_cells": 4,
+        "covered_cells": 4,
+        "remaining_cells": 0
+      }
+    },
+    {
+      "name": "complete round passes handover closeout",
+      "ok": true,
+      "detail": {
+        "panel": "cast-8",
+        "order": "1af90c9231d8be9f184df7cf48837d936fd7f48df4083ad04b9a6fc3f75183f9",
+        "movement_verified": true,
+        "covered_cells": 4,
+        "remaining_cells": 0
+      }
+    },
+    {
+      "name": "pass book keeps both round receipts in order",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "same transmission payloads are redelivered idempotently",
+      "ok": true,
+      "detail": [
+        {
+          "retained": false,
+          "transmission": "scan-a",
+          "received": 3,
+          "useful": 3
+        },
+        {
+          "retained": false,
+          "transmission": "scan-b",
+          "received": 3,
+          "useful": 3
+        }
+      ]
+    },
+    {
+      "name": "reorder/redelivery/quality-trap do not change classifications",
+      "ok": true,
+      "detail": {
+        "duplicates": 3,
+        "excluded": 2
+      }
+    },
+    {
+      "name": "quality-excluded echoes never count as coverage and screening is unchanged",
+      "ok": true,
+      "detail": {
+        "panel": "cast-8",
+        "limit": 12,
+        "evidence": {
+          "points": [
+            {
+              "position": 0,
+              "level": "4",
+              "count": 1,
+              "events": [
+                "e0"
+              ]
+            },
+            {
+              "position": 1,
+              "level": "16",
+              "count": 1,
+              "events": [
+                "e1"
+              ]
+            },
+            {
+              "position": 3,
+              "level": "4",
+              "count": 1,
+              "events": [
+                "e3"
+              ]
+            },
+            {
+              "position": 4,
+              "level": "3",
+              "count": 1,
+              "events": [
+                "e4"
+              ]
+            },
+            {
+              "position": 6,
+              "level": "20",
+              "count": 1,
+              "events": [
+                "e6"
+              ]
+            },
+            {
+              "position": 7,
+              "level": "5",
+              "count": 1,
+              "events": [
+                "e7"
+              ]
+            }
+          ],
+          "discarded_conflicts": [],
+          "ignored": 2,
+          "duplicates": 3
+        },
+        "positions": 6,
+        "alerts": [
+          1,
+          6
+        ],
+        "alert_fraction": "1/3",
+        "min_level": "3",
+        "max_level": "20"
+      }
+    },
+    {
+      "name": "quality-flagged rows are accounted as excluded",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "retrace probe batch is archived",
+      "ok": true,
+      "detail": {
+        "retained": true,
+        "transmission": "retrace-split-round",
+        "received": 4,
+        "useful": 4
+      }
+    },
+    {
+      "name": "after real rescan records every required cast-8 cell is observed",
+      "ok": true,
+      "detail": {
+        "registered_cells": 8,
+        "required_material": 8,
+        "exempt_support": 0,
+        "blocked": 0,
+        "observed_positions": 8,
+        "observed_required_material": 8,
+        "alert_positions": [
+          1,
+          6
+        ]
+      }
+    },
+    {
+      "name": "formerly missing cell 2 now has the actual retrace source r2",
+      "ok": true,
+      "detail": {
+        "panel": "cast-8",
+        "observed": true,
+        "position": 2,
+        "level": "9/2",
+        "count": 1,
+        "events": [
+          "r2"
+        ],
+        "encoder_state": "material"
+      }
+    },
+    {
+      "name": "formerly missing cell 5 now has the actual retrace source r5",
+      "ok": true,
+      "detail": {
+        "panel": "cast-8",
+        "observed": true,
+        "position": 5,
+        "level": "7/2",
+        "count": 1,
+        "events": [
+          "r5"
+        ],
+        "encoder_state": "material"
+      }
+    },
+    {
+      "name": "untouched neighbours 3 and 4 keep their original event sources e3/e4",
+      "ok": true,
+      "detail": {
+        "pos3": [
+          "e3"
+        ],
+        "pos4": [
+          "e4"
+        ]
+      }
+    },
+    {
+      "name": "the re-scan re-confirms the two over-limit cells 1 and 6",
+      "ok": true,
+      "detail": [
+        1,
+        6
+      ]
+    }
+  ],
+  "all_ok": true
+}

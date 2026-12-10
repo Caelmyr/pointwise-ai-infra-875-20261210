@@ -1,0 +1,16 @@
+{
+  "panel": "cast-8",
+  "origin": 0,
+  "cells": [
+    "material",
+    "material",
+    "material",
+    "material",
+    "material",
+    "material",
+    "material",
+    "material"
+  ],
+  "max_cells": 6,
+  "max_entries": 2
+}

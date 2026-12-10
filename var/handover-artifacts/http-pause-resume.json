@@ -1,0 +1,679 @@
+{
+  "order": "1af90c9231d8be9f184df7cf48837d936fd7f48df4083ad04b9a6fc3f75183f9",
+  "before_resume": {
+    "order": "1af90c9231d8be9f184df7cf48837d936fd7f48df4083ad04b9a6fc3f75183f9",
+    "panel": "cast-8",
+    "machine": "gantry-A",
+    "legs": [
+      {
+        "leg": 0,
+        "queue_state": "complete",
+        "physical_state": "partial",
+        "passes": [
+          {
+            "pass_id": "handover-first",
+            "machine": "gantry-A",
+            "start": 1,
+            "stop": 2,
+            "actual_cells": 1,
+            "peak": 18,
+            "receipt": "70c6405b3d92a83b42fab368bfc2791f20568a13ba41ddc0187dda941fae2e8d"
+          }
+        ],
+        "planned_cells": 2,
+        "remaining_cells": 1,
+        "covered": 1,
+        "remaining": [
+          {
+            "start": 2,
+            "stop": 3
+          }
+        ]
+      },
+      {
+        "leg": 1,
+        "queue_state": "ready",
+        "physical_state": "open",
+        "passes": [],
+        "planned_cells": 2,
+        "remaining_cells": 2,
+        "covered": 0,
+        "remaining": [
+          {
+            "start": 5,
+            "stop": 7
+          }
+        ]
+      }
+    ],
+    "remaining": [
+      {
+        "leg": 0,
+        "start": 2,
+        "stop": 3
+      },
+      {
+        "leg": 1,
+        "start": 5,
+        "stop": 7
+      }
+    ],
+    "resumable": true,
+    "planned_cells": 4,
+    "covered_cells": 1,
+    "remaining_cells": 3
+  },
+  "old_receipt": {
+    "actual_cells": 1,
+    "leg": 0,
+    "machine": "gantry-A",
+    "order": "1af90c9231d8be9f184df7cf48837d936fd7f48df4083ad04b9a6fc3f75183f9",
+    "panel": "cast-8",
+    "pass_id": "handover-first",
+    "peak": 18,
+    "receipt": "70c6405b3d92a83b42fab368bfc2791f20568a13ba41ddc0187dda941fae2e8d",
+    "start": 1,
+    "stop": 2
+  },
+  "replay_identical": true,
+  "after_replay_remainder": {
+    "order": "1af90c9231d8be9f184df7cf48837d936fd7f48df4083ad04b9a6fc3f75183f9",
+    "panel": "cast-8",
+    "machine": "gantry-A",
+    "legs": [
+      {
+        "leg": 0,
+        "queue_state": "complete",
+        "physical_state": "partial",
+        "passes": [
+          {
+            "pass_id": "handover-first",
+            "machine": "gantry-A",
+            "start": 1,
+            "stop": 2,
+            "actual_cells": 1,
+            "peak": 18,
+            "receipt": "70c6405b3d92a83b42fab368bfc2791f20568a13ba41ddc0187dda941fae2e8d"
+          }
+        ],
+        "planned_cells": 2,
+        "remaining_cells": 1,
+        "covered": 1,
+        "remaining": [
+          {
+            "start": 2,
+            "stop": 3
+          }
+        ]
+      },
+      {
+        "leg": 1,
+        "queue_state": "ready",
+        "physical_state": "open",
+        "passes": [],
+        "planned_cells": 2,
+        "remaining_cells": 2,
+        "covered": 0,
+        "remaining": [
+          {
+            "start": 5,
+            "stop": 7
+          }
+        ]
+      }
+    ],
+    "remaining": [
+      {
+        "leg": 0,
+        "start": 2,
+        "stop": 3
+      },
+      {
+        "leg": 1,
+        "start": 5,
+        "stop": 7
+      }
+    ],
+    "resumable": true,
+    "planned_cells": 4,
+    "covered_cells": 1,
+    "remaining_cells": 3
+  },
+  "continuation_receipt": {
+    "order": "1af90c9231d8be9f184df7cf48837d936fd7f48df4083ad04b9a6fc3f75183f9",
+    "leg": 0,
+    "machine": "gantry-A",
+    "pass_id": "handover-continue-l0",
+    "start": 2,
+    "stop": 3,
+    "peak": 22,
+    "receipt": "6c72da4d3fe73866f6c7e5e3bff0e89f62245d5ea19d2c3db68aa9757f832880",
+    "actual_cells": 1,
+    "panel": "cast-8"
+  },
+  "after_continue_remainder": {
+    "order": "1af90c9231d8be9f184df7cf48837d936fd7f48df4083ad04b9a6fc3f75183f9",
+    "panel": "cast-8",
+    "machine": "gantry-A",
+    "legs": [
+      {
+        "leg": 0,
+        "queue_state": "complete",
+        "physical_state": "complete",
+        "passes": [
+          {
+            "pass_id": "handover-first",
+            "machine": "gantry-A",
+            "start": 1,
+            "stop": 2,
+            "actual_cells": 1,
+            "peak": 18,
+            "receipt": "70c6405b3d92a83b42fab368bfc2791f20568a13ba41ddc0187dda941fae2e8d"
+          },
+          {
+            "pass_id": "handover-continue-l0",
+            "machine": "gantry-A",
+            "start": 2,
+            "stop": 3,
+            "actual_cells": 1,
+            "peak": 22,
+            "receipt": "6c72da4d3fe73866f6c7e5e3bff0e89f62245d5ea19d2c3db68aa9757f832880"
+          }
+        ],
+        "planned_cells": 2,
+        "remaining_cells": 0,
+        "covered": 2,
+        "remaining": []
+      },
+      {
+        "leg": 1,
+        "queue_state": "ready",
+        "physical_state": "open",
+        "passes": [],
+        "planned_cells": 2,
+        "remaining_cells": 2,
+        "covered": 0,
+        "remaining": [
+          {
+            "start": 5,
+            "stop": 7
+          }
+        ]
+      }
+    ],
+    "remaining": [
+      {
+        "leg": 1,
+        "start": 5,
+        "stop": 7
+      }
+    ],
+    "resumable": true,
+    "planned_cells": 4,
+    "covered_cells": 2,
+    "remaining_cells": 2
+  },
+  "leg_one_receipt": {
+    "order": "1af90c9231d8be9f184df7cf48837d936fd7f48df4083ad04b9a6fc3f75183f9",
+    "leg": 1,
+    "machine": "gantry-A",
+    "pass_id": "handover-l1",
+    "start": 5,
+    "stop": 7,
+    "peak": 40,
+    "receipt": "6bffa83df8b57525c09248a120be083bfee779ec8b1f908b8ba945213e8bd704",
+    "actual_cells": 2,
+    "panel": "cast-8"
+  },
+  "final_remainder": {
+    "order": "1af90c9231d8be9f184df7cf48837d936fd7f48df4083ad04b9a6fc3f75183f9",
+    "panel": "cast-8",
+    "machine": "gantry-A",
+    "legs": [
+      {
+        "leg": 0,
+        "queue_state": "complete",
+        "physical_state": "complete",
+        "passes": [
+          {
+            "pass_id": "handover-first",
+            "machine": "gantry-A",
+            "start": 1,
+            "stop": 2,
+            "actual_cells": 1,
+            "peak": 18,
+            "receipt": "70c6405b3d92a83b42fab368bfc2791f20568a13ba41ddc0187dda941fae2e8d"
+          },
+          {
+            "pass_id": "handover-continue-l0",
+            "machine": "gantry-A",
+            "start": 2,
+            "stop": 3,
+            "actual_cells": 1,
+            "peak": 22,
+            "receipt": "6c72da4d3fe73866f6c7e5e3bff0e89f62245d5ea19d2c3db68aa9757f832880"
+          }
+        ],
+        "planned_cells": 2,
+        "remaining_cells": 0,
+        "covered": 2,
+        "remaining": []
+      },
+      {
+        "leg": 1,
+        "queue_state": "complete",
+        "physical_state": "complete",
+        "passes": [
+          {
+            "pass_id": "handover-l1",
+            "machine": "gantry-A",
+            "start": 5,
+            "stop": 7,
+            "actual_cells": 2,
+            "peak": 40,
+            "receipt": "6bffa83df8b57525c09248a120be083bfee779ec8b1f908b8ba945213e8bd704"
+          }
+        ],
+        "planned_cells": 2,
+        "remaining_cells": 0,
+        "covered": 2,
+        "remaining": []
+      }
+    ],
+    "remaining": [],
+    "resumable": false,
+    "planned_cells": 4,
+    "covered_cells": 4,
+    "remaining_cells": 0
+  },
+  "final_closeout": {
+    "panel": "cast-8",
+    "order": "1af90c9231d8be9f184df7cf48837d936fd7f48df4083ad04b9a6fc3f75183f9",
+    "movement_verified": true,
+    "covered_cells": 4,
+    "remaining_cells": 0
+  },
+  "pass_book": {
+    "order": "1af90c9231d8be9f184df7cf48837d936fd7f48df4083ad04b9a6fc3f75183f9",
+    "machine": null,
+    "passes": 3,
+    "motion_cells_in_receipts": 4,
+    "receipts": [
+      {
+        "actual_cells": 1,
+        "leg": 0,
+        "machine": "gantry-A",
+        "order": "1af90c9231d8be9f184df7cf48837d936fd7f48df4083ad04b9a6fc3f75183f9",
+        "panel": "cast-8",
+        "pass_id": "handover-first",
+        "peak": 18,
+        "receipt": "70c6405b3d92a83b42fab368bfc2791f20568a13ba41ddc0187dda941fae2e8d",
+        "start": 1,
+        "stop": 2
+      },
+      {
+        "actual_cells": 1,
+        "leg": 0,
+        "machine": "gantry-A",
+        "order": "1af90c9231d8be9f184df7cf48837d936fd7f48df4083ad04b9a6fc3f75183f9",
+        "panel": "cast-8",
+        "pass_id": "handover-continue-l0",
+        "peak": 22,
+        "receipt": "6c72da4d3fe73866f6c7e5e3bff0e89f62245d5ea19d2c3db68aa9757f832880",
+        "start": 2,
+        "stop": 3
+      },
+      {
+        "actual_cells": 2,
+        "leg": 1,
+        "machine": "gantry-A",
+        "order": "1af90c9231d8be9f184df7cf48837d936fd7f48df4083ad04b9a6fc3f75183f9",
+        "panel": "cast-8",
+        "pass_id": "handover-l1",
+        "peak": 40,
+        "receipt": "6bffa83df8b57525c09248a120be083bfee779ec8b1f908b8ba945213e8bd704",
+        "start": 5,
+        "stop": 7
+      }
+    ]
+  },
+  "order_status": [
+    "complete",
+    "complete"
+  ],
+  "old_receipt_after": {
+    "actual_cells": 1,
+    "leg": 0,
+    "machine": "gantry-A",
+    "order": "1af90c9231d8be9f184df7cf48837d936fd7f48df4083ad04b9a6fc3f75183f9",
+    "panel": "cast-8",
+    "pass_id": "handover-first",
+    "peak": 18,
+    "receipt": "70c6405b3d92a83b42fab368bfc2791f20568a13ba41ddc0187dda941fae2e8d",
+    "start": 1,
+    "stop": 2
+  },
+  "checks": [
+    {
+      "name": "reopened ledger returns the true un-walked remainder [2,3)+[5,7)",
+      "ok": true,
+      "detail": [
+        {
+          "leg": 0,
+          "start": 2,
+          "stop": 3
+        },
+        {
+          "leg": 1,
+          "start": 5,
+          "stop": 7
+        }
+      ]
+    },
+    {
+      "name": "short trip covered exactly one cell and the order is still resumable",
+      "ok": true,
+      "detail": {
+        "order": "1af90c9231d8be9f184df7cf48837d936fd7f48df4083ad04b9a6fc3f75183f9",
+        "panel": "cast-8",
+        "machine": "gantry-A",
+        "legs": [
+          {
+            "leg": 0,
+            "queue_state": "complete",
+            "physical_state": "partial",
+            "passes": [
+              {
+                "pass_id": "handover-first",
+                "machine": "gantry-A",
+                "start": 1,
+                "stop": 2,
+                "actual_cells": 1,
+                "peak": 18,
+                "receipt": "70c6405b3d92a83b42fab368bfc2791f20568a13ba41ddc0187dda941fae2e8d"
+              }
+            ],
+            "planned_cells": 2,
+            "remaining_cells": 1,
+            "covered": 1,
+            "remaining": [
+              {
+                "start": 2,
+                "stop": 3
+              }
+            ]
+          },
+          {
+            "leg": 1,
+            "queue_state": "ready",
+            "physical_state": "open",
+            "passes": [],
+            "planned_cells": 2,
+            "remaining_cells": 2,
+            "covered": 0,
+            "remaining": [
+              {
+                "start": 5,
+                "stop": 7
+              }
+            ]
+          }
+        ],
+        "remaining": [
+          {
+            "leg": 0,
+            "start": 2,
+            "stop": 3
+          },
+          {
+            "leg": 1,
+            "start": 5,
+            "stop": 7
+          }
+        ],
+        "resumable": true,
+        "planned_cells": 4,
+        "covered_cells": 1,
+        "remaining_cells": 3
+      }
+    },
+    {
+      "name": "old receipt always reflects only the one cell actually walked",
+      "ok": true,
+      "detail": {
+        "actual_cells": 1,
+        "leg": 0,
+        "machine": "gantry-A",
+        "order": "1af90c9231d8be9f184df7cf48837d936fd7f48df4083ad04b9a6fc3f75183f9",
+        "panel": "cast-8",
+        "pass_id": "handover-first",
+        "peak": 18,
+        "receipt": "70c6405b3d92a83b42fab368bfc2791f20568a13ba41ddc0187dda941fae2e8d",
+        "start": 1,
+        "stop": 2
+      }
+    },
+    {
+      "name": "resending the same receipt returns the stored document",
+      "ok": true,
+      "detail": {
+        "actual_cells": 1,
+        "leg": 0,
+        "machine": "gantry-A",
+        "order": "1af90c9231d8be9f184df7cf48837d936fd7f48df4083ad04b9a6fc3f75183f9",
+        "panel": "cast-8",
+        "pass_id": "handover-first",
+        "peak": 18,
+        "receipt": "70c6405b3d92a83b42fab368bfc2791f20568a13ba41ddc0187dda941fae2e8d",
+        "start": 1,
+        "stop": 2
+      }
+    },
+    {
+      "name": "replaying the same receipt does not change the remainder",
+      "ok": true,
+      "detail": [
+        {
+          "leg": 0,
+          "start": 2,
+          "stop": 3
+        },
+        {
+          "leg": 1,
+          "start": 5,
+          "stop": 7
+        }
+      ]
+    },
+    {
+      "name": "continuation walks the genuine leg-0 remainder [2,3)",
+      "ok": true,
+      "detail": {
+        "order": "1af90c9231d8be9f184df7cf48837d936fd7f48df4083ad04b9a6fc3f75183f9",
+        "leg": 0,
+        "machine": "gantry-A",
+        "pass_id": "handover-continue-l0",
+        "start": 2,
+        "stop": 3,
+        "peak": 22,
+        "receipt": "6c72da4d3fe73866f6c7e5e3bff0e89f62245d5ea19d2c3db68aa9757f832880",
+        "actual_cells": 1,
+        "panel": "cast-8"
+      }
+    },
+    {
+      "name": "only leg 1 [5,7) remains after the continuation",
+      "ok": true,
+      "detail": [
+        {
+          "leg": 1,
+          "start": 5,
+          "stop": 7
+        }
+      ]
+    },
+    {
+      "name": "leg 1 walks [5,7) two cells",
+      "ok": true,
+      "detail": {
+        "order": "1af90c9231d8be9f184df7cf48837d936fd7f48df4083ad04b9a6fc3f75183f9",
+        "leg": 1,
+        "machine": "gantry-A",
+        "pass_id": "handover-l1",
+        "start": 5,
+        "stop": 7,
+        "peak": 40,
+        "receipt": "6bffa83df8b57525c09248a120be083bfee779ec8b1f908b8ba945213e8bd704",
+        "actual_cells": 2,
+        "panel": "cast-8"
+      }
+    },
+    {
+      "name": "same retrace round finishes with 4/4 physical coverage",
+      "ok": true,
+      "detail": {
+        "order": "1af90c9231d8be9f184df7cf48837d936fd7f48df4083ad04b9a6fc3f75183f9",
+        "panel": "cast-8",
+        "machine": "gantry-A",
+        "legs": [
+          {
+            "leg": 0,
+            "queue_state": "complete",
+            "physical_state": "complete",
+            "passes": [
+              {
+                "pass_id": "handover-first",
+                "machine": "gantry-A",
+                "start": 1,
+                "stop": 2,
+                "actual_cells": 1,
+                "peak": 18,
+                "receipt": "70c6405b3d92a83b42fab368bfc2791f20568a13ba41ddc0187dda941fae2e8d"
+              },
+              {
+                "pass_id": "handover-continue-l0",
+                "machine": "gantry-A",
+                "start": 2,
+                "stop": 3,
+                "actual_cells": 1,
+                "peak": 22,
+                "receipt": "6c72da4d3fe73866f6c7e5e3bff0e89f62245d5ea19d2c3db68aa9757f832880"
+              }
+            ],
+            "planned_cells": 2,
+            "remaining_cells": 0,
+            "covered": 2,
+            "remaining": []
+          },
+          {
+            "leg": 1,
+            "queue_state": "complete",
+            "physical_state": "complete",
+            "passes": [
+              {
+                "pass_id": "handover-l1",
+                "machine": "gantry-A",
+                "start": 5,
+                "stop": 7,
+                "actual_cells": 2,
+                "peak": 40,
+                "receipt": "6bffa83df8b57525c09248a120be083bfee779ec8b1f908b8ba945213e8bd704"
+              }
+            ],
+            "planned_cells": 2,
+            "remaining_cells": 0,
+            "covered": 2,
+            "remaining": []
+          }
+        ],
+        "remaining": [],
+        "resumable": false,
+        "planned_cells": 4,
+        "covered_cells": 4,
+        "remaining_cells": 0
+      }
+    },
+    {
+      "name": "handover closeout verifies the resumed order",
+      "ok": true,
+      "detail": {
+        "panel": "cast-8",
+        "order": "1af90c9231d8be9f184df7cf48837d936fd7f48df4083ad04b9a6fc3f75183f9",
+        "movement_verified": true,
+        "covered_cells": 4,
+        "remaining_cells": 0
+      }
+    },
+    {
+      "name": "pass book preserves the three real trips with cell counts 1,1,2",
+      "ok": true,
+      "detail": [
+        {
+          "actual_cells": 1,
+          "leg": 0,
+          "machine": "gantry-A",
+          "order": "1af90c9231d8be9f184df7cf48837d936fd7f48df4083ad04b9a6fc3f75183f9",
+          "panel": "cast-8",
+          "pass_id": "handover-first",
+          "peak": 18,
+          "receipt": "70c6405b3d92a83b42fab368bfc2791f20568a13ba41ddc0187dda941fae2e8d",
+          "start": 1,
+          "stop": 2
+        },
+        {
+          "actual_cells": 1,
+          "leg": 0,
+          "machine": "gantry-A",
+          "order": "1af90c9231d8be9f184df7cf48837d936fd7f48df4083ad04b9a6fc3f75183f9",
+          "panel": "cast-8",
+          "pass_id": "handover-continue-l0",
+          "peak": 22,
+          "receipt": "6c72da4d3fe73866f6c7e5e3bff0e89f62245d5ea19d2c3db68aa9757f832880",
+          "start": 2,
+          "stop": 3
+        },
+        {
+          "actual_cells": 2,
+          "leg": 1,
+          "machine": "gantry-A",
+          "order": "1af90c9231d8be9f184df7cf48837d936fd7f48df4083ad04b9a6fc3f75183f9",
+          "panel": "cast-8",
+          "pass_id": "handover-l1",
+          "peak": 40,
+          "receipt": "6bffa83df8b57525c09248a120be083bfee779ec8b1f908b8ba945213e8bd704",
+          "start": 5,
+          "stop": 7
+        }
+      ]
+    },
+    {
+      "name": "both legs eventually complete",
+      "ok": true,
+      "detail": [
+        "complete",
+        "complete"
+      ]
+    },
+    {
+      "name": "the original receipt is immutable after continuation",
+      "ok": true,
+      "detail": {
+        "actual_cells": 1,
+        "leg": 0,
+        "machine": "gantry-A",
+        "order": "1af90c9231d8be9f184df7cf48837d936fd7f48df4083ad04b9a6fc3f75183f9",
+        "panel": "cast-8",
+        "pass_id": "handover-first",
+        "peak": 18,
+        "receipt": "70c6405b3d92a83b42fab368bfc2791f20568a13ba41ddc0187dda941fae2e8d",
+        "start": 1,
+        "stop": 2
+      }
+    }
+  ],
+  "all_ok": true,
+  "http_health": {
+    "status": "ready"
+  },
+  "http_base": "http://127.0.0.1:18080"
+}

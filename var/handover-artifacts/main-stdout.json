@@ -1,0 +1,14 @@
+{
+  "all_ok": true,
+  "manual_order": "08f0dd36503ca14e38b2bacbfeb79438d0d0a0bf6e54c49ad4165b0b0553d138",
+  "manual_receipt_cells": 6,
+  "strategy_order": "1af90c9231d8be9f184df7cf48837d936fd7f48df4083ad04b9a6fc3f75183f9",
+  "complete_closeout": {
+    "panel": "cast-8",
+    "order": "1af90c9231d8be9f184df7cf48837d936fd7f48df4083ad04b9a6fc3f75183f9",
+    "movement_verified": true,
+    "covered_cells": 4,
+    "remaining_cells": 0
+  },
+  "artifact": "var/handover-artifacts/main-report.json"
+}

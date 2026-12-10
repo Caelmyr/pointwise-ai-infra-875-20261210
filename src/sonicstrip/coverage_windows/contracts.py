@@ -33,9 +33,10 @@ class ValidatedPlan:
     windows: tuple[Window, ...]
     material: int
     support: int
+    strategy: dict | None = None
 
     def document(self):
-        return {
+        document = {
             "panel": self.panel,
             "windows": [window.document() for window in self.windows],
             "material_cells": self.material,
@@ -43,3 +44,6 @@ class ValidatedPlan:
             "total_cells": self.material + self.support,
             "entries": len(self.windows),
         }
+        if self.strategy is not None:
+            document["strategy"] = self.strategy
+        return document

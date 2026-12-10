@@ -1,8 +1,12 @@
+from dataclasses import replace
+
 from ..coverage_windows.service import compare_routes, schedule, travel
 from ..echo_intake.service import Signals
 from ..echo_stats.service import compare, level_at, screen, thresholds
+from ..evidence_view import build_evidence, build_strategy
 from ..retrace_work.service import WorkOrders
 from ..storage import field
+from ..track_map.contracts import number
 from ..track_map.service import Geometry
 from ..travel_receipt.service import Motion
 from .contracts import PanelOrder
@@ -34,6 +38,31 @@ class Station:
         plan = schedule(request, self.geometry)
         result = screen(request, self.echo)
         return self.orders.submit(request, plan, result)
+
+    def evidence(self, request):
+        return build_evidence(request, self.geometry, self.echo)
+
+    def retrace_plan(self, request):
+        """Issue an evidence-backed strategy plan with coverage and cost."""
+        panel = field(request, "panel")
+        limit = number(request, "limit", 0, 10**10)
+        choice = request.get("strategy", "precise-split")
+        evidence = build_evidence({"panel": panel, "limit": limit}, self.geometry, self.echo)
+        track = self.geometry.read(panel)
+        validated, meta = build_strategy(track, evidence, choice)
+        plan = replace(validated, strategy=meta)
+        result = screen({"panel": panel, "limit": limit}, self.echo)
+        order = self.orders.submit(request, plan, result)
+        return {
+            "panel": panel,
+            "limit": limit,
+            "strategy": meta,
+            "evidence": evidence,
+            "order": order,
+        }
+
+    def remainder(self, request):
+        return self.motion.remainder(request, self.orders)
 
     def check_integrity(self, request):
         return self.motion.integrity(request, self.orders)

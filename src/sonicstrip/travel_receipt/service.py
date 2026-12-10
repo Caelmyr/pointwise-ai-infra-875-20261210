@@ -1,3 +1,4 @@
+from ..coverage_windows.contracts import Window
 from ..coverage_windows.service import compare_windows
 from ..storage import field
 from .contracts import Traversal
@@ -13,6 +14,59 @@ class Motion:
 
     def receipt(self, request):
         return self.footage.read(field(request, "order"), field(request, "pass_id"))
+
+    def remainder(self, request, tracker):
+        """True un-walked remainder of an order, derived from receipts.
+
+        Queue leg status is only a report flag; this view subtracts every
+        stored pass interval from each planned leg so a partial trip (for
+        example a handover short run stopped mid-leg) never closes cells.
+        """
+        order = tracker.order(request)
+        receipts = self.footage.list(order["order"])
+        legs = []
+        next_segments = []
+        totals = {"planned_cells": 0, "covered_cells": 0, "remaining_cells": 0}
+        for index, window_doc in enumerate(order["plan"]["windows"]):
+            planned = Window.parse(window_doc)
+            leg_receipts = [item for item in receipts if item.get("leg") == index]
+            comparison = compare_windows([planned.document()], leg_receipts)
+            if comparison["remaining_cells"] == 0:
+                physical_state = "complete"
+            elif comparison["covered"]:
+                physical_state = "partial"
+            else:
+                physical_state = "open"
+            passes = [{
+                "pass_id": item["pass_id"],
+                "machine": item["machine"],
+                "start": item["start"],
+                "stop": item["stop"],
+                "actual_cells": item["actual_cells"],
+                "peak": item["peak"],
+                "receipt": item.get("receipt"),
+            } for item in leg_receipts]
+            legs.append({
+                "leg": index,
+                "queue_state": order["status"][index],
+                "physical_state": physical_state,
+                "passes": passes,
+                **comparison,
+            })
+            totals["planned_cells"] += comparison["planned_cells"]
+            totals["covered_cells"] += comparison["covered"]
+            totals["remaining_cells"] += comparison["remaining_cells"]
+            for segment in comparison["remaining"]:
+                next_segments.append({"leg": index, **segment})
+        return {
+            "order": order["order"],
+            "panel": order["panel"],
+            "machine": order["machine"],
+            "legs": legs,
+            "remaining": next_segments,
+            "resumable": totals["remaining_cells"] > 0,
+            **totals,
+        }
 
     def integrity(self, request, tracker):
         order = tracker.order(request)
